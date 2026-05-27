@@ -1,0 +1,41 @@
+<mvc:View controllerName="com.fiori.project2.controller.Main"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"   xmlns:form="sap.ui.layout.form">
+    <Page id="page" title="{i18n>title}">
+        <content>
+        
+            <Table 
+             items="{oProductModel>/productDetails}">
+            <columns>
+            <Column >
+            <Text text="Product Num"/>
+            </Column>
+              <Column >
+            <Text text="Product Qty"/>
+            </Column>
+              <Column >
+            <Text text="Product ID"/>
+            </Column>
+            </columns> 
+
+ <items>
+<ColumnListItem >
+  <cells> 
+                 <Text text="{oProductModel>prodNo}" />
+                <Text text="{oProductModel>prodQty}" />
+                <Text text="{oProductModel>prodId}" />
+
+                
+<!-- <VBox class="sapUiMediumMargin">
+                <Text text ="{twoWayModel>/name}"/>
+                <Text text ="{twoWayModel>/age}"/>
+                <Text text="{twoWayModel>/salary}" />
+                </VBox> -->
+
+</cells>
+</ColumnListItem>
+</items> 
+            </Table>
+        </content>
+    </Page>
+</mvc:View>

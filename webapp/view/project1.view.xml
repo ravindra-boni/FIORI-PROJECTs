@@ -1,0 +1,9 @@
+<mvc:View controllerName="my.project.project1.controller.project1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page title="Products">
+    <content>
+    <Text id="textName" text="welcome to SAP UI5"/>
+    </content>
+    </Page>
+    </mvc:View>
